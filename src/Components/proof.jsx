@@ -1,5 +1,5 @@
 import React from "react";
-import { scrollToContact } from "../hooks/useAuditCTA";
+import { scrollToContact } from "../hooks/Useauditcta";
 
 const Proof = () => {
   return (
